@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+q5/_build/
+models/
+*.q5
+*.safetensors
+*.bin
+*.pt
+*.pth
+q5_3b_result.txt
+
+# secrets: never commit these
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*token*
+*secret*
+*credential*
+*.session
+id_rsa*

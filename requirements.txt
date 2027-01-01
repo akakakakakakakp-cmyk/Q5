@@ -1,0 +1,8 @@
+# Installed automatically by الملف_التشغيلي.py when missing
+torch>=2.1
+torchvision
+numpy
+# for Hugging Face models
+transformers
+accelerate
+safetensors
